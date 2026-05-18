@@ -1,0 +1,9 @@
+[submodule "ParkinsonApp"]
+	path = ParkinsonApp
+	url = git@github.com:MichalPorazko/ParkinsonApp.git
+[submodule "SensorsApp"]
+	path = SensorsApp
+	url = git@github.com:MichalPorazko/SensorsApp.git
+[submodule "LoggingApp"]
+	path = LoggingApp
+	url = git@github.com:MichalPorazko/LoggingApp.git
